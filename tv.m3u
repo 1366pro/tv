@@ -1,0 +1,492 @@
+#EXTM3U url-tvg="http://lichphatsong.site/schedule/epg.xml" refresh="3600" tvg-shift=0 cache=500 deinterlace=1 aspect-ratio=16:9 m3uautoload=1
+
+#EXTINF:-1 tvg-id="vtv1hd" tvg-logo="https://images.fptplay53.net/media/channels/OTT_BAK/2026/06/07/vtv-6410x230_1780822225341.jpg", VTV6
+#https://live-a.fptplay53.net/live/media/vtv6/live247-hls-avc/vtv6.m3u8
+https://live.fptplay53.net/live/media/v6abr/live247-hls-avc/v6abr.m3u8
+
+#EXTINF:-1 tvg-id="vtv1hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv1-hd_165657381026.png", VTV1
+https://live-a.fptplay53.net/live/media/vtv1/live247-hls-avc/vtv1.m3u8
+
+#EXTINF:-1 tvg-id="vtv2hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv2-hd_16565576783.png", VTV2
+#https://live-a.fptplay53.net/live/media/vtv2/live247-hls-avc/vtv2.m3u8
+https://live.fptplay53.net/live/media/v2abr/live247-hls-avc/v2abr.m3u8
+
+#EXTINF:-1 tvg-id="vtv3hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv3-hd_165657381668.png", VTV3
+#https://live-a.fptplay53.net/live/media/vtv3/live247-hls-avc/vtv3.m3u8
+https://live.fptplay53.net/live/media/v3abr/live247-hls-avc/v3abr.m3u8
+
+#EXTINF:-1 tvg-id="vtv4hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv4-hd_165657382285.png", VTV4
+https://live-a.fptplay53.net/live/media/vtv4/live247-hls-avc/vtv4.m3u8
+
+#EXTINF:-1 tvg-id="vtv5hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv5-hd_165657382858.png", VTV5
+https://live-a.fptplay53.net/live/media/vtv5/live247-hls-avc/vtv5.m3u8
+
+#EXTINF:-1 tvg-id="vtv5hdtnb" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2023/05/07/icon_channel_vtv5-tay-nguyen_168344480529.jpg", VTV5 Tây Nguyên
+https://vips-livecdn.fptplay.net/live/media/vtv5tn/live-hls-avc/vtv5tn.m3u8
+
+#EXTINF:-1 tvg-id="vtv5hdtnb" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2023/04/03/icon_channel_vtv5-tay-nam-bo_168048836001.jpg", VTV5 Tây Nam Bộ
+https://vips-livecdn.fptplay.net/live/media/vtv5tnb/live-hls-avc/vtv5tnb.m3u8
+
+#EXTINF:-1 tvg-id="vtv7hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv7-hd_165655773646.png", VTV7
+https://live-a.fptplay53.net/live/media/vtv7/live247-hls-avc/vtv7.m3u8
+
+#EXTINF:-1 tvg-id="vtv8hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv8-hd_165657496167.png", VTV8
+https://vips-livecdn.fptplay.net/live/media/vtv8/live-hls-avc/vtv8.m3u8
+
+#EXTINF:-1 tvg-id="vtv9hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv9-hd_165657032671.png", VTV9
+https://live-a.fptplay53.net/live/media/vtv9/live247-hls-avc/vtv9.m3u8
+
+#EXTINF:-1 tvg-id="vtv10hd" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2026/03/26/icon_channel_vtv10_17744918995.jpg", VTV10
+https://freem3u.xyz/api/live/play.m3u8?vid=98
+
+
+
+#EXTINF:-1 tvg-id="hanoi1" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_hanoitv-1_165649238167.png", HaNoiTV 1
+https://vips-livecdn.fptplay.net/live/media/hanoitv1/live-hls-avc/hanoitv1.m3u8
+
+#EXTINF:-1 tvg-id="hanoi2" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/06/04/icon_channel_the-thao-test-1_174900434903.jpg", HaNoiTV 2 4K
+https://vips-livecdn.fptplay.net/live/media/hanoitv2/live-hls-avc/hanoitv2.m3u8
+
+#EXTINF:-1 tvg-id="antvhd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_antv_165655612485.png", ANTV
+https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="qpvnhd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_quoc-phong-vn_165647856201.png", QPVN
+https://vips-livecdn.fptplay.net/live/media/quocphongvn/live-hls-avc/quocphongvn.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/09/05/icon_channel_vietnam-today_175705565938.jpg", Vietnam Today
+#https://live.fptplay53.net/fnxhd1/vntoday_vhls.smil/chunklist_b5000000.m3u8
+https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/vietnamtoday-avc1_4000000=10000-mp4a_131600=20000.m3u8
+
+#EXTINF:-1 tvg-id="davinci" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/da-vinci-hd.png", Da Vinci
+https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="afnhd" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/afn-hd1.png", Asian Food Network
+https://live.fptplay53.net/fnxhd2/afchd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="kix" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/kix-hd-1.jpg", KIX
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="outdoorfhd" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/outdoor-hd1.png", Outdoor Channel
+https://live.fptplay53.net/epzhd2/outdoorfhd_vhls.smil/chunklist_b5000000.m3u8
+
+
+
+#EXTINF:-1 tvg-id="htv1" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv1_165655706945.png", HTV1
+https://live.fptplay53.net/epzhd1/htv1_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="binhduong1" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv1_165655706945.png", HTV1
+https://live.fptplay53.net/epzhd2/btv1_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htv2hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv2_165657612334.png", HTV2
+https://live.fptplay53.net/epzhd1/htv2hd_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htv3" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv3_165655827991.png", HTV3
+https://live.fptplay53.net/epzhd1/htv3_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvkey" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv4_165647670055.png", HTV Key
+https://live.fptplay53.net/epzhd1/htv4_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="btv9" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/btv9.png", HTV5
+https://live.fptplay53.net/fnxsd1/btv9_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htv7hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv7-hd_16565582880.png", HTV7
+https://live.fptplay53.net/epzhd1/htv7hd_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htv9hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htv9-hd_165655829886.png", HTV9
+https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvcgiadinhhd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-gia-dinh_165649309084.png", HTVC Gia Đình
+https://live.fptplay53.net/epzhd1/htvcgiadinh_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvcphunuhd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-phu-nu_165649324998.png", HTVC Phụ Nữ
+https://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvcthuanviet" tvg-logo="https://images.fptplay.net/media/channels/OTT/2023/04/10/icon_channel_htvc-thuan-viet-hd_168110078414.jpg", HTVC Thuần Việt
+https://live.fptplay53.net/epzhd1/htvcthuanviethd_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvccanhachd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-ca-nhac_165649309816.png", HTVC Ca Nhạc
+https://live.fptplay53.net/epzhd1/htvcmusic_vhls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="htvcphimhd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-phim_165649310755.png", HTVC Phim
+https://live.fptplay53.net/epzhd1/htvcmovieshd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="htvcplushd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-plus_165657613324.png", HTVC Plus
+https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="htvcdulichhd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-du-lich_165649303894.png", HTVC Du Lịch
+https://live.fptplay53.net/epzhd1/htvcdulich_vhls.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="htvthethaohd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_htvc-the-thao_165649315483.png", HTV Thể Thao
+https://live.fptplay53.net/epzhd1/htvcthethao_vhls.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="vungtau" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_ba-ria-vung-tau_165655617345.png", HTV Thể Thao
+https://live.fptplay53.net/epzsd1/bariavungtau_hls.smil/chunklist_b2500000.m3u8
+
+
+
+#EXTINF:-1 tvg-id="vinhlong1hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_thvl1_165657384745.png", THVL1
+https://live-a.fptplay53.net/live/media/vinhlong1/live247-hls-avc/vinhlong1.m3u8
+
+#EXTINF:-1 tvg-id="vinhlong2hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_vinh-long-2_165657385615.png", THVL2
+https://live-a.fptplay53.net/live/media/vinhlong2/live247-hls-avc/vinhlong2.m3u8
+
+#EXTINF:-1 tvg-id="vinhlong3hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_vinh-long-3_165657386388.png", THVL3
+https://live-a.fptplay53.net/live/media/vinhlong3/live247-hls-avc/vinhlong3.m3u8
+
+#EXTINF:-1 tvg-id="vinhlong4hd" tvg-logo="https://images.fptplay.net/media/channels/icon_channel_vinh-long-4-hd_165657387754.png", THVL4
+https://live.fptplay53.net/epzhd2/vinhlong4-hd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="vinhlong5hd" tvg-logo="https://img-ali1.tv360.vn/image1/2025/09/26/10/1758857744376/434dd0684f49_480_270.png", THVL5
+https://live.fptplay53.net/epzsd1/vinhlong5_vhls.smil/chunklist_b5000000.m3u8
+
+
+
+#EXTINF:-1 tvg-id="kiengiang" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/15/icon_channel_an-giang-1_175256667973.jpg", An Giang 1
+https://live.fptplay53.net/epzsd1/angiang01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="angiang" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_an-giang_175372455025.jpg", An Giang 2
+https://live.fptplay53.net/epzsd1/angiang_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="angiang" tvg-logo="https://mediaauto.vn/wp-content/uploads/2026/02/angiang-03.jpg", An Giang 3
+https://live.fptplay53.net/epzsd1/angiang03_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="bacninh" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/14/bac-ninh_1752460891250.jpg", Bắc Ninh
+https://live.fptplay53.net/fnxsd1/bacninh01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="camau" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_ca-mau_165655821089.png", Cà Mau
+https://live.fptplay53.net/epzsd1/camau_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="caobang" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_cao-bang_165647577645.png", Cao Bằng
+https://live.fptplay53.net/fnxsd1/caobang_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="cantho" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_can-tho_165655892661.png", Cần Thơ 1
+https://live.fptplay53.net/epzsd1/cantho_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="cantho" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/15/icon_channel_can-tho-2_17525666008.jpg", Cần Thơ 2
+https://live.fptplay53.net/epzsd1/cantho02_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="cantho" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/22/icon_channel_can-tho-3_175316740134.jpg", Cần Thơ 3
+https://live.fptplay53.net/epzsd1/cantho03_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="danang1" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_da-nang-1_175372497803.jpg", Đà Nẵng 1
+https://live.fptplay53.net/epzsd1/danang1_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="danang2" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_da-nang-2_175372504187.jpg", Đà Nẵng 2
+https://live.fptplay53.net/epzsd1/danang2_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="daklak" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_dak-lak_165655700424.png", Đắk Lắk
+https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dienbien" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_dien-bien_165655822623.png", Điện Biên
+https://live.fptplay53.net/fnxsd1/dienbien_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="dongnai1" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_dong-nai-1_165647580636.png", Đồng Nai 1
+https://live.fptplay53.net/epzsd1/dongnai1_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="dongnai2" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_dong-nai-2_165647581958.png", Đồng Nai 2
+https://live.fptplay53.net/epzsd1/dongnai2_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="dongthap" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_dong-thap_175372506849.jpg", Đồng Tháp 1
+https://live.fptplay53.net/epzsd1/dongthap_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="dongthap" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_dong-thap_175372506849.jpg", Đồng Tháp 2
+https://live.fptplay53.net/epzsd1/dongthaphd_hls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="gialai" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_gia-lai_165655889103.png", Gia Lai
+https://live.fptplay53.net/epzsd1/gialai01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="hatinh" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/05/23/icon_channel_ha-tinh_174797217734.jpg", Hà Tĩnh
+https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="haiphong" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_hai-phong_165655891473.png", Hải Phòng
+https://live.fptplay53.net/fnxsd1/haiphong_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="haiduong" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/15/icon_channel_hai-phong-3_175256651697.jpg", Hải Phòng 3
+https://live.fptplay53.net/fnxsd1/haiphongplus_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="hungyen" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_hung-yen_165649316692.png", Hưng Yên
+https://live.fptplay53.net/fnxsd1/hungyen_2000.stream/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="khanhhoa" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_khanh-hoa_165655831351.png", Khánh Hòa
+https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="khanhhoa1" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/11/icon_channel_khanh-hoa-1_175222872302.jpg", Khánh Hòa 1
+https://live.fptplay53.net/epzsd1/khanhhoa01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="laichau" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_lai-chau_165649245279.png", Lai Châu
+https://live.fptplay53.net/fnxsd1/laichau_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="langson" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_lang-son_165658527667.png", Lạng Sơn
+https://live.fptplay53.net/fnxsd1/langson_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="laocai" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_lao-cai_165655834795.png", Lào Cai
+https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="lamdong" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_lam-dong_165649239929.png", Lâm Đồng 1
+https://live.fptplay53.net/epzsd1/lamdong01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="daknong" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_lam-dong_165649239929.png", Lâm Đồng 2
+https://live.fptplay53.net/epzsd1/lamdong02_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="nghean" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_nghe-an_165649322667.png", Nghệ An
+https://live.fptplay53.net/fnxsd1/nghean_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="ninhbinh" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_ninh-binh_16564926022.png", Ninh Bình
+https://live.fptplay53.net/fnxsd1/ninhbinh_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="phutho" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_phu-tho_165655747761.png", Phú Thọ
+https://live.fptplay53.net/fnxsd1/phutho_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="quangngai" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_quang-ngai_175372543706.jpg", Quảng Ngãi 1
+https://live.fptplay53.net/epzsd1/quangngai_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="quangngai" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/15/icon_channel_quang-ngai-1_175256671591.jpg", Quảng Ngãi 2
+https://live.fptplay53.net/epzsd1/quangngai01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="quangninh1" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_quang-ninh-1_16565586222.png", Quảng Ninh 1
+https://live.baoquangninh.vn/qtvlive/tv1live.m3u8
+
+#EXTINF:-1 tvg-id="quangninh3" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_quang-ninh-3_165656039913.png", Quảng Ninh 3
+https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
+
+#EXTINF:-1 tvg-id="quangtri" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/29/icon_channel_quang-tri_175375981485.jpg", Quảng Trị
+https://live.fptplay53.net/epzsd1/quangtri_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="sonla" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_son-la_165655885735.png", Sơn La
+https://live.fptplay53.net/fnxsd1/sonla_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="tayninhhd" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/07/11/icon_channel_tay-ninh-1_175222896552.jpg", Tây Ninh
+https://live.fptplay53.net/epzsd1/tayninh01_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="thainguyen" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_thai-nguyen_165655752393.png", Thái Nguyên
+https://streaming.thainguyentv.vn/hls/livestream.m3u8
+
+#EXTINF:-1 tvg-id="thanhhoa" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_thanh-hoa_165657035591.png", Thanh Hóa
+https://live.fptplay53.net/fnxsd1/thanhhoa_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="hue" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/03/06/icon_channel_thua-thien-hue_174125217218.jpg", Thừa Thiên Huế
+https://live.fptplay53.net/epzsd1/hue_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="tuyenquang" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_tuyen-quang_165656041779.png", Tuyên Quang
+https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist_b2500000.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671787624.png.webp", VOVGT Hà Nội
+https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671787823.png.webp", VOVGT Hồ Chí Minh
+https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671788606.png.webp", VOVGT Mekong
+https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671787010.png.webp", VOV1
+https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671787175.png.webp", VOV2
+https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671787383.png.webp", VOV3
+https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671789171.png.webp", VOV4
+https://stream-cdn.vov.vn/live/vov4-audio_only.m3u8
+
+#EXTINF:-1 tvg-logo="https://foxxradio.com/upload/vi/1671788035.png.webp", VOV5
+https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CBr490C/voh99.png", VOH FM 99.9Mhz
+https://strm.voh.com.vn/radio/channel3/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hgSzG3Z/voh956.png", VOH FM 95.6Mhz
+https://strm.voh.com.vn/radio/channel1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://voh.com.vn/images/thumb_no_img.jpg", VOH FM 87.7Mhz
+https://strm.voh.com.vn/radio/channel5/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RTqj6Y9/voh610.png", VOH AM 610Khz
+https://strm.voh.com.vn/radio/channel2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://cloudcdnvod.tek4tv.vn//MAM/OVP/Image/Playlist/2022/11/04/logo/04112022110831/110832_z3846211079342_aa59839f019726c4b788c89d47e06ff5.jpg", Hà Nội Radio - FM90
+https://cloudcdnfm90.tek4tv.vn/HANOIFM90/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://cloudcdnvod.tek4tv.vn//MAM/VNews/Image/Playlist/2024/01/16/logo/16012024162843/162842_fm96.jpg", Hà Nội Radio - FM96
+https://cloudcdnfm90.tek4tv.vn/HANOI96/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0CzB0yh/danang.png", Đà Nẵng Radio
+https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="vtvcab1hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/47_40cd7330.jpg", Vie Giải Trí
+https://freem3u.xyz/api/live/play.m3u8?vid=180
+
+#EXTINF:-1 tvg-id="vtvcab2hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/kenh-2_ce40790f.jpg", Phim Việt
+https://freem3u.xyz/api/live/play.m3u8?vid=175
+
+#EXTINF:-1 tvg-id="vtvcab3hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/on-sports_756f7916.jpg", ON Sports
+#https://xem.hoiquan.click/TichHop/OnLive/LIVE/?user=onsports
+
+#EXTINF:-1 tvg-id="vtvcab4hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-on-movies-01_d2a5d26a.jpg", ON Movies
+https://freem3u.xyz/api/live/play.m3u8?vid=181
+
+#EXTINF:-1 tvg-id="vtvcab5hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-onechannel_093be041.jpg", ON Echannel
+https://freem3u.xyz/api/live/play.m3u8?vid=182
+
+#EXTINF:-1 tvg-id="vtvcab6hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-on-sports_91c6373e.jpg", ON Sports+
+#https://xem.hoiquan.click/TichHop/OnLive/LIVE/?user=onsportsplus
+
+#EXTINF:-1 tvg-id="vtvcab7hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/bo-logo-on-the-thao-van-hoa-xa-hoi-chuan-vtvcab-18-1_b13b7241.jpg", ON O2TV
+https://freem3u.xyz/api/live/play.m3u8?vid=136
+
+#EXTINF:-1 tvg-id="vtvcab8hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/bo-logo-on-xa-hoi-hoa-chuan-vtvcab-28_43e41faa.jpg", ON BiBi
+https://freem3u.xyz/api/live/play.m3u8?vid=178
+
+#EXTINF:-1 tvg-id="vtvcab9hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-infotv_1c69ec8d.jpg", ON Info TV
+https://freem3u.xyz/api/live/play.m3u8?vid=189
+
+#EXTINF:-1 tvg-id="vtvcab10hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/kenh-10_f448d047.jpg", ON Cine
+https://freem3u.xyz/api/live/play.m3u8?vid=176
+
+#EXTINF:-1 tvg-id="vtvcab12hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-styletv_b0660a32.jpg", ON Style TV
+https://freem3u.xyz/api/live/play.m3u8?vid=184
+
+#EXTINF:-1 tvg-id="vtvcab15hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/bo-logo-on-the-thao-van-hoa-xa-hoi-chuan-vtvcab-22_42ecf324.jpg", ON Music
+https://freem3u.xyz/api/live/play.m3u8?vid=185
+
+#EXTINF:-1 tvg-id="vtvcab17hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-on-trendingtv-01_66ef5ac5.jpg", ON Trending TV
+https://freem3u.xyz/api/live/play.m3u8?vid=186
+
+#EXTINF:-1 tvg-id="vtvcab19hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/57_2987c0f8.jpg", Vie Dramas
+https://freem3u.xyz/api/live/play.m3u8?vid=177
+
+#EXTINF:-1 tvg-id="vtvcab20hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-vfamily_8ebfce2c.jpg", ON VFamily
+https://freem3u.xyz/api/live/play.m3u8?vid=187
+
+#EXTINF:-1 tvg-id="vtvcab21hd" tvg-logo="https://img-ali1.tv360.vn/image1/2025/07/21/14/1753083917555/313a5cc8943c_480_270.png", ON Kids
+https://freem3u.xyz/api/live/play.m3u8?vid=179
+
+#EXTINF:-1 tvg-id="vtvcab23hd" tvg-logo="https://mediaauto.vn/wp-content/uploads/266up266/jpg/2025/ongolf-hd.jpg", ON Golf
+#https://xem.hoiquan.click/TichHop/OnLive/LIVE/?user=ongolf
+
+
+
+#EXTINF:-1 tvg-id="sctv1hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/1_cc823220.jpg", SCTV1
+https://liveh12.seenow.vn/hls/SCTV1/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv2hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/2_fd5dc799.jpg", SCTV2
+https://liveh12.seenow.vn/hls/SCTV2/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv3hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/3_efafd3ec.jpg", SCTV3
+https://liveh34.vtvprime.vn/hls/SCTV3/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv4hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/4_23b344ec.jpg", SCTV4
+https://liveh12.seenow.vn/hls/SCTV4/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv5hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/5_4efd92d7.jpg", SCTV5
+https://liveh12.seenow.vn/hls/SCTV5/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv6hd" tvg-logo="https://mediaauto.vn/wp-content/uploads/266up266/jpg/2025/sctv6_film.png", SCTV6 - Phim truyện
+https://live.fptplay53.net/epzhd2/film360_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="sctv7hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/7_15259bbf.jpg", SCTV7
+https://liveh34.vtvprime.vn/hls/SCTV7/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv8hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/8_efcc1082.jpg", SCTV8
+https://liveh34.vtvprime.vn/hls/SCTV8/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv9hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/9_2e957ae2.jpg", SCTV9
+https://liveh34.vtvprime.vn/hls/SCTV9/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv10hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/10_dd39c053.jpg", SCTV10
+https://liveh34.vtvprime.vn/hls/SCTV10/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv11hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/11_18513b6b.jpg", SCTV11
+https://liveh12.seenow.vn/hls/SCTV11/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv12hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/12_c58b7453.jpg", SCTV12
+https://liveh34.vtvprime.vn/hls/SCTV12/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv13hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/13_29828548.jpg", SCTV13
+https://liveh34.vtvprime.vn/hls/SCTV13/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv14hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/14_614545db.jpg", SCTV14
+https://liveh34.vtvprime.vn/hls/SCTV14/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv15hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/15_f6a8241e.jpg", SCTV15 - SSport2
+https://liveh12.seenow.vn/hls/SCTV15/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv16hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/16_47eb3436.jpg", SCTV16
+https://liveh12.seenow.vn/hls/SCTV16/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv17hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/17_03ba5e54.jpg", SCTV17 - SSport
+https://liveh12.seenow.vn/hls/SCTV17/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv18hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/18_664a253b.jpg", SCTV18
+https://liveh34.vtvprime.vn/hls/SCTV18/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv19hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/19_3b86f52a.jpg", SCTV19
+https://liveh12.seenow.vn/hls/SCTV19/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv20hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/20_6c70556d.jpg", SCTV20
+https://liveh12.seenow.vn/hls/SCTV20/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv21hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/21_8f6788be.jpg", SCTV21
+https://liveh12.seenow.vn/hls/SCTV21/03.m3u8
+
+#EXTINF:-1 tvg-id="sctv22hd" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/22_881fabb7.jpg", SCTV22 - SSport1
+https://liveh12.seenow.vn/hls/SCTV22/03.m3u8
+
+#EXTINF:-1 tvg-id="sctvhdpth" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/82_51400b18.jpg", SCTV Phim Tổng Hợp
+https://e8.endpoint.cdn.sctvonline.vn/channel/sctvphimtonghop/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="arirang" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_arirang_165655613785.png", Arirang
+#http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+https://live.fptplay53.net/fnxhd2/arirang_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="bbcworldnews" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_bbc-news_165649290562.png", BBC World News
+#https://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8
+http://125hvt.ddns.net:21585/bbc/index.m3u8
+
+#EXTINF:-1 tvg-id="bloomberg" tvg-logo="https://img.lichphatsong.site/logo/bloomberg.png", Bloomberg
+http://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8
+
+#EXTINF:-1 tvg-id="cgtn" tvg-logo="https://mediaauto.vn/wp-content/uploads/266up266/jpg/cgtn.png", CGTN
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+
+#EXTINF:-1 tvg-id="cna" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_channel-newsasia_165649295091.png", Channel NewsAsia
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+
+#EXTINF:-1 tvg-id="cnn" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_cnn_165647576261.png", CNN
+http://125hvt.ddns.net:21585/cnn/index.m3u8
+
+#EXTINF:-1 tvg-id="cnbc" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_cnbc_165649295947.png", CNBC
+https://live.fptplay53.net/fnxsd1/cnbc_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="dw" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_dw_165649234541.png", DW News
+#https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+https://live.fptplay53.net/fnxhd2/dwenglish_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="france24eng" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_france-24_165649308045.png", France 24
+https://live.fptplay53.net/fnxhd2/france24_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="kbsworld" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2025/01/06/icon_channel_kbs-world_17361454245.jpg", KBS World
+https://live.fptplay53.net/epzhd2/kbs_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="nhkworld" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_nhk-world-hd_165655732823.png", NHK World
+https://live.fptplay53.net/fnxhd2/nhkworld_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_nhk-world-hd_165655732823.png", NHK World Premium
+https://cdn.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.dropbox.com/s/0qhlyms83dc5mf4/RTNews500.jpg?dl=1", RT News
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_2500Kb.m3u8
+
+#EXTINF:-1 tvg-id="tv5monde" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_tv5-monde_165655762918.png", TV5 Monde Asie
+https://live.fptplay53.net/fnxhd2/tv5_hls.smil/chunklist_b2500000.m3u8
+
+#EXTINF:-1 tvg-id="trtworld" tvg-logo="https://mediaauto.vn/wp-content/uploads/266up266/jpg/logo-kenh-trtworld-1.jpg", TRT World
+https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
