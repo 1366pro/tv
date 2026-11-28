@@ -5,11 +5,12 @@
 https://live.fptplay53.net/live/media/v6abr/live247-hls-avc/v6abr.m3u8
 
 #EXTINF:-1 tvg-id="vtv1hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv1-hd_165657381026.png", VTV1
-https://live-a.fptplay53.net/live/media/vtv1/live247-hls-avc/vtv1.m3u8
+#https://live-a.fptplay53.net/live/media/vtv1/live247-hls-avc/vtv1.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="vtv2hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv2-hd_16565576783.png", VTV2
 #https://live-a.fptplay53.net/live/media/vtv2/live247-hls-avc/vtv2.m3u8
-https://live.fptplay53.net/live/media/v2abr/live247-hls-avc/v2abr.m3u8
+#https://live.fptplay53.net/live/media/v2abr/live247-hls-avc/v2abr.m3u8
 
 #EXTINF:-1 tvg-id="vtv3hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv3-hd_165657381668.png", VTV3
 #https://live-a.fptplay53.net/live/media/vtv3/live247-hls-avc/vtv3.m3u8
