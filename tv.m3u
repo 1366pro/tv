@@ -7,14 +7,13 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist_720p.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="vtv3hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv3-hd_165657381668.png", VTV3
-#https://live-a.fptplay53.net/live/media/vtv3/live247-hls-avc/vtv3.m3u8
-https://live.fptplay53.net/live/media/v3abr/live247-hls-avc/v3abr.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="vtv4hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv4-hd_165657382285.png", VTV4
-https://live-a.fptplay53.net/live/media/vtv4/live247-hls-avc/vtv4.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="vtv5hd" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_vtv5-hd_165657382858.png", VTV5
-https://live-a.fptplay53.net/live/media/vtv5/live247-hls-avc/vtv5.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="vtv5hdtnb" tvg-logo="https://images.fptplay53.net/media/channels/OTT/2023/05/07/icon_channel_vtv5-tay-nguyen_168344480529.jpg", VTV5 Tây Nguyên
 https://vips-livecdn.fptplay.net/live/media/vtv5tn/live-hls-avc/vtv5tn.m3u8
